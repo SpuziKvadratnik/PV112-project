@@ -1,0 +1,35 @@
+{
+    "cmake.generator": "Visual Studio 18 2026",
+    "cmake.platform": "x64",
+    "cmake.buildDirectory": "${workspaceFolder}/build-test",
+    "cmake.configureOnOpen": true,
+    "cmake.parallelJobs": 1,
+    "cmake.configureSettings": {
+        "VISITLAB_ROOT": "${workspaceFolder}/../../../3. Rocnik 2. Semester (6.)/PB009/framework"
+    },
+    "cmake.options.statusBarVisibility": "visible",
+    "cmake.options.advanced": {
+        "kit": {
+            "statusBarVisibility": "visible"
+        },
+        "variant": {
+            "statusBarVisibility": "visible"
+        },
+        "buildTarget": {
+            "statusBarVisibility": "visible"
+        },
+        "build": {
+            "statusBarVisibility": "visible"
+        },
+        "launchTarget": {
+            "statusBarVisibility": "visible"
+        },
+        "launch": {
+            "statusBarVisibility": "visible"
+        },
+        "debug": {
+            "statusBarVisibility": "visible"
+        }
+    },
+    "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools"
+}
